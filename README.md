@@ -48,7 +48,7 @@ Happy hacking and hunting 🧙‍♂️
  - [Username Check](#-username-check)
  - [People Investigations](#-people-investigations)
  - [Email Search / Email Check](#-email-search--email-check)
- - [Phone Number Research](#-phone-number-research)
+ - [](#-phone-number-research)
 -  [Vehicle / Automobile Research](#-vehicle--automobile-research)
  - [Expert Search](#-expert-search)
  - [Company Research](#-company-research)
